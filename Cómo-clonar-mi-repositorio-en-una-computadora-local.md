@@ -18,7 +18,7 @@ Sobre la lista de archivos, da clic en  Código.
 ![1](https://user-images.githubusercontent.com/105657994/184913563-b4aca6a2-5a81-4524-8d19-41395dc06509.png)
 
 ## Abre la Git Bash
-Abre la Git Bash en el directorio de trabajo con la ubicación en donde quieres clonar el directorio.
+Abre la Git Bash en el directorio de trabajo con la ubicación en donde quieres clonar el repositorio.
 
 ![2](https://user-images.githubusercontent.com/105657994/184915690-4ebb3aa8-3118-4441-bdfe-1303de1433d0.png)
 
